@@ -30,7 +30,7 @@ jobs:
         run: npm install -g fsh-sushi
 
       - name: Check out Git repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build
         working-directory: shorthand/FhirDataEvaluatorIG
@@ -54,7 +54,7 @@ jobs:
     runs-on: ubuntu-22.04
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download Generated Resources
         uses: actions/download-artifact@v4
@@ -107,7 +107,7 @@ jobs:
 
     steps:
       - name: Check out Git repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Blazectl
         run: .github/scripts/install-blazectl.sh
@@ -213,7 +213,7 @@ jobs:
 
     steps:
       - name: Check out Git repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Download Jar
         uses: actions/download-artifact@v4
